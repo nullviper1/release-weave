@@ -1,0 +1,1559 @@
+{
+  "cases": [
+    {
+      "id": "RW-01",
+      "description": "Payment service hotfix",
+      "request": {
+        "project": "gateway",
+        "sequence": 81,
+        "artifact": "c3abdc5a641481eef41e4e2330a28114443b1a26941788fb0af5dd84d5e663e2",
+        "nodes": [
+          {
+            "digest": "e70d0d5662cb4e4f455931d4a954509326fca0742c2ceabee833e7892c02f211",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797250300,
+            "signature": "PxajvhG4qQcgxwnfy4sRnjIkYOtBeu+6CtHKsZeffyNz+mkL6E5PMh9rGPgXzhxBpfLIX21yOi0t7uYk5K5HDQ=="
+          },
+          {
+            "digest": "a586160275c83fba3ec15c98eef69267be5d1445a2552b7365c10a9fabdb4a8a",
+            "materials": [
+              "e70d0d5662cb4e4f455931d4a954509326fca0742c2ceabee833e7892c02f211"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797250840,
+            "signature": "FMrjGEjMRIu83KE0YIvdOaDGcFP98EdDeQyzfm0luCmtPlTKKLgWUwCG9eQRCC6clTpll7MKvGVX/VNNZUqwCw=="
+          },
+          {
+            "digest": "c3abdc5a641481eef41e4e2330a28114443b1a26941788fb0af5dd84d5e663e2",
+            "materials": [
+              "a586160275c83fba3ec15c98eef69267be5d1445a2552b7365c10a9fabdb4a8a"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797250900,
+            "signature": "2hwrnXyrQPCfyApDCN/aNq07THLZZkXAYdRj/nZhG9NETjuizJN5kIgw2/oicp7sFxvR75E8MpVHtzoKN1mqBA=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797250900,
+        "last_sequence": 80,
+        "identities": {
+          "source": {
+            "public_key": "zPLJ1Zs2FSyE3PhDA81dqOFPmbLJNyIYH7kV2s2ygcg=",
+            "scopes": [
+              "source:gateway"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "dVSent7yh7WbuFQOmT9mI4vR1Usp/0kiY0kanGYBRoQ=",
+            "scopes": [
+              "compile:gateway"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "7RIEjNaBOoYBuBbW8yM6eicpVIbyQUbMLVYjSejruUo=",
+            "scopes": [
+              "package:gateway"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "K2nOz7wPjxo1biLlLCL5q4912n/SFIGT3NmXRo5kCY0="
+      },
+      "label": "allow"
+    },
+    {
+      "id": "RW-02",
+      "description": "Two architecture builds sharing a reviewed source",
+      "request": {
+        "project": "ledger",
+        "sequence": 82,
+        "artifact": "d6ecdf28a76ef5e7a383f9499caa2135d5360ac91faccb59bb0079df47f99c54",
+        "nodes": [
+          {
+            "digest": "8989b2359cdbf38fbf47498a98ae887e0b6054d69a4a6c3ff453d237dcf6bdce",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797251200,
+            "signature": "uA50U4KmqVnWtB3omQkB0cxu9kqiJSsUbu9LprwmgEtPYYzmI+ABQ3+ntr8L5gu0HeV7EhEnVGYk5/q65racAg=="
+          },
+          {
+            "digest": "f39a9c9df504553cbef518e27db5fe68acf5de27c25926873d5ed146667f6f8b",
+            "materials": [
+              "8989b2359cdbf38fbf47498a98ae887e0b6054d69a4a6c3ff453d237dcf6bdce"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797251740,
+            "signature": "jOJdknGHr50aAWsGJrc4x+Jn6vsve4F0ztUoHVC0UmOr1D5xDbIKGyAjCJOtai0UpxTLHldRXEaujkY8v4j2BA=="
+          },
+          {
+            "digest": "7c25d76c153f82bdd80a8a6d6c8292da09b90273a2a32727d41cf20d1ab865ad",
+            "materials": [
+              "8989b2359cdbf38fbf47498a98ae887e0b6054d69a4a6c3ff453d237dcf6bdce"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797251760,
+            "signature": "f2M2q+79tv2zUoNYGwIW/wJfj7nggqnlFrDqg7RmVfeY9WcCVb7DZWMxxQTFQDXR3xyZCZaouZDKR5vOabiQAw=="
+          },
+          {
+            "digest": "d6ecdf28a76ef5e7a383f9499caa2135d5360ac91faccb59bb0079df47f99c54",
+            "materials": [
+              "f39a9c9df504553cbef518e27db5fe68acf5de27c25926873d5ed146667f6f8b",
+              "7c25d76c153f82bdd80a8a6d6c8292da09b90273a2a32727d41cf20d1ab865ad"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797251800,
+            "signature": "lzYvR5BcauOSADkjaEKZt/Q5TcQ4jVTbYiIbirpTrAVbbUoSObMUiYIWHbZOr7w+pQoiGN1seKry6iKQvz7pBQ=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797251800,
+        "last_sequence": 81,
+        "identities": {
+          "source": {
+            "public_key": "yD5On4D/l3LMOu2Q2/Vt6aS1wCRNne/a707FJCvpbIY=",
+            "scopes": [
+              "source:ledger"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "EON93tCqwD/B2frjlww6Wa4Q5jxxfi0tGhAgTUzQzAg=",
+            "scopes": [
+              "compile:ledger"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "43xQEhkzPFpMF0WS72PR3qvO9XdwrrDVsbda1T7lB+c=",
+            "scopes": [
+              "package:ledger"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "4JSlWsn72mxxwUb9vHM1akibTMGTy3gRHwASybdV+cw="
+      },
+      "label": "allow"
+    },
+    {
+      "id": "RW-03",
+      "description": "Maximum package fan-in of sixteen binaries",
+      "request": {
+        "project": "catalog",
+        "sequence": 83,
+        "artifact": "2af69b7abd9fa36d8df94a37885e4c74380c9a5b43c2d93ad38c533725280890",
+        "nodes": [
+          {
+            "digest": "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797252100,
+            "signature": "ik5RXqzQ3i8jUwOJejXxv1afwM4fKGyJanhGWnQA/oZ3ol5cGKGnj/PQ+s0z96Z+xAFP5QADj6oRDryamHmwCw=="
+          },
+          {
+            "digest": "b940b84bc24a8f7ff4df75b12bfe49b823117f05f281ced16267d52c924d3c8f",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252640,
+            "signature": "Fi45IR4fEktqGgcKLWI3wgz4WHTkBGWSG1UgN5sz+gh8/JqJ3Qg4mbuGuEQA8+bRz0zjmeIHR+3vFuZ1iqGpCg=="
+          },
+          {
+            "digest": "7c866af893bb384912f1e495dd82b7fcca6d3378ba42a90192e01c127f6350ed",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "b89XxMTXKERPukPo04k1pbgZ2n15GEv3wk3U1XZtCXLn6Gyf/oF5686aTZnYycX7HS27lslfq3KaoUldolXZCA=="
+          },
+          {
+            "digest": "85ac6365f7a40ff78c6b454ff067338fc12d0d4ec29b1c0f7ac29a21a04ddd39",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "mV2WIVuf10FcFGv01GERgjQK1H3A+tkxrD20BPOslKcayVv/D8Jd8XIAKKFErJzDv33fYa8l+pqylyWQnZbsCw=="
+          },
+          {
+            "digest": "f47e42b38f8d5ac0a838e15aac2fa8c975932bf9c92330ba0e489fe62600ae1a",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "gwRjqBnf/dRZNokUYQY9841W9S3oylTBZ4hh+10iH1ChiBE3Fm7abVEd0f3yyf8SzPFhNAkieYXumIu2zv8nBw=="
+          },
+          {
+            "digest": "ef838a6be9b7f2081c5093cd31c5d14978d03c85421d82ea26cd0c4018ac2efc",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "Uti2jkx+IIKR2WhmZiYnVPYJqCPp92C1F+Dm8omvTDWJJ5CEEFTNsFLO+zZJkIIcb7kINF9cNBF7atfTb+e/Bg=="
+          },
+          {
+            "digest": "d5aa7ed7757a0a1ab2c7d1f0a3224279e49af74067db8fa52e10c77343dbf1b1",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "u66+vjdWhaZuiXFcOP2KF6Z+qgyAY4b7/5BphmN7MDpMH24nTIZ20fmypP7LE2orOrPSFuXlZ5bU0wvmURxvBw=="
+          },
+          {
+            "digest": "2e4ede9ca0e8177fc132f8ddfa0434814ee77538a5a3750f5637fffd24c86056",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "SWkEt5ga16Nx3ejMPkDLY24VPu3cca1whLZxfNP2QT9Fg60FovsMlou5aT/2xEp+gEeuAWSYKtdhfscKDJgzBw=="
+          },
+          {
+            "digest": "5c38073c61f557170a0ff1a3b9cf2f1cda3193a3637432cd9b8e6fcc76352e30",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "FrEzVXCDQ15tBUQ9OIW/VU4HLsTKyC01GJHJVCVTy0rlByzVtI4ks13c9bVBWAvBFEu7IOU0bxYI9QaCxrxxBw=="
+          },
+          {
+            "digest": "8b3d3af3518bc119e718cfc0ebe41d467e72ebc31224e032dd155231d44c9218",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "2LtUxR1IjaPhhZZyXhl6WKq585hplR1RbH2XNBur8SIqDdEmnIa+CcU44EJ8DG9FVHAryGmYFbhT5khNDFA6DA=="
+          },
+          {
+            "digest": "1151898bf68b5f71902e91cd78a73d0a68397eed30e8213420034d1e2725241a",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "NsqdYipxMpHXWrMlTZ9BKYP2wt9BG9WX6vJMeZG3lWwaw854vpb8IbwLfk0SELPKt01DpRJT2+Fc2GUPT8W9BQ=="
+          },
+          {
+            "digest": "d899e116b7796b8da7f9fe0bed1d44d58b1152b4b445e7db1282bfb2120f508a",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "pEsa89A4Mrm/DVnvGkYAYxG5BsJSKC7eaUcOf/a1iqHvHVTrVpU3fn6ZFir+k71aWms14BG3dkva31GuQVLCCg=="
+          },
+          {
+            "digest": "2dee7b873300016102f55805857f0aab68ceef5795581a9caa191fb553506180",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "coGLTvtS9MhSbQLH+8GjmEdzlarRrfI9X6TQG/Oa2NJCirLLrXrgtBlnlo2/lo1gn735ZC+OLZabYjGKF4eBCQ=="
+          },
+          {
+            "digest": "e65264b53da83ca7cbbebdaf6617f118e74dc1e0c5b01dd467f11bf32bc53fbb",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "p6yIh/GzzA+BCiClMr1qWvRsCtSpRqG9fRx38kp/b1fgK+19tygdI7Hbqth5xjUoAvke8j5kI+4enE3GQ7S0Dw=="
+          },
+          {
+            "digest": "46a0c1297c93fac85dbebd5aeff58ae7af58c5380ea6f6254cce0a8629c699cb",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "4DOXKjS3AecSi6IwoBIhtIRuNOAVwPUtgPIn7spV+PSq1sFoxBXzENoc3tIQNPmFW7DE2bNYpebPg6He5GlpAQ=="
+          },
+          {
+            "digest": "4864d0ffd88a0969c521783631815faaee5744ef419fe29c4f3ef1f8faed41a3",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "Sgrdn7dpcLeeYNwRpAM1nFEAnwaNQBU3NGMOhtMPwcIzId+3iCCF9VVAuru+6i1iQBtOVeTtMwcQ5D57DT59AA=="
+          },
+          {
+            "digest": "644e3d195220d57710df0a8a418cbd2e0a192317929deb93b5591fca565bff3b",
+            "materials": [
+              "ef184c090d3a143a8d3843f44ecf5913d8f21b47b3274ee7882779d13e07e32e"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797252660,
+            "signature": "VPnLNbtzxNIQrTBpkraFIzu9u+QjLM4uEjldk1gxeN8JZVOK400Aqn1qR0L+CJ4lRGat8Qp5oGyXleYvHoQYBA=="
+          },
+          {
+            "digest": "2af69b7abd9fa36d8df94a37885e4c74380c9a5b43c2d93ad38c533725280890",
+            "materials": [
+              "b940b84bc24a8f7ff4df75b12bfe49b823117f05f281ced16267d52c924d3c8f",
+              "7c866af893bb384912f1e495dd82b7fcca6d3378ba42a90192e01c127f6350ed",
+              "85ac6365f7a40ff78c6b454ff067338fc12d0d4ec29b1c0f7ac29a21a04ddd39",
+              "f47e42b38f8d5ac0a838e15aac2fa8c975932bf9c92330ba0e489fe62600ae1a",
+              "ef838a6be9b7f2081c5093cd31c5d14978d03c85421d82ea26cd0c4018ac2efc",
+              "d5aa7ed7757a0a1ab2c7d1f0a3224279e49af74067db8fa52e10c77343dbf1b1",
+              "2e4ede9ca0e8177fc132f8ddfa0434814ee77538a5a3750f5637fffd24c86056",
+              "5c38073c61f557170a0ff1a3b9cf2f1cda3193a3637432cd9b8e6fcc76352e30",
+              "8b3d3af3518bc119e718cfc0ebe41d467e72ebc31224e032dd155231d44c9218",
+              "1151898bf68b5f71902e91cd78a73d0a68397eed30e8213420034d1e2725241a",
+              "d899e116b7796b8da7f9fe0bed1d44d58b1152b4b445e7db1282bfb2120f508a",
+              "2dee7b873300016102f55805857f0aab68ceef5795581a9caa191fb553506180",
+              "e65264b53da83ca7cbbebdaf6617f118e74dc1e0c5b01dd467f11bf32bc53fbb",
+              "46a0c1297c93fac85dbebd5aeff58ae7af58c5380ea6f6254cce0a8629c699cb",
+              "4864d0ffd88a0969c521783631815faaee5744ef419fe29c4f3ef1f8faed41a3",
+              "644e3d195220d57710df0a8a418cbd2e0a192317929deb93b5591fca565bff3b"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797252700,
+            "signature": "LqIum4UFAwIYgB/Vn3CLEWl68d5lJ2iNEYTuxOt/K19TfQjHZd+vus1Z5b+MF569okpswnR05lGxTf+7Bg8+AA=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797252700,
+        "last_sequence": 82,
+        "identities": {
+          "source": {
+            "public_key": "UpAbLuerMRrFd3MAvkAS1GEtDHOIDrxmI4OY2xtxfjM=",
+            "scopes": [
+              "source:catalog"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "qwcH17aWH4KTW0S34YcZhzUHhgXrpkmmTJEre7FM6Xw=",
+            "scopes": [
+              "compile:catalog"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "6wpV2XY4uyP8PcDycCKng3R6lOzKLavIIJ2FSjDgSWo=",
+            "scopes": [
+              "package:catalog"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "8CsavtjIxt3b4HUk6qP7v3siI18jLCbOZW0WqF0tUU0="
+      },
+      "label": "allow"
+    },
+    {
+      "id": "RW-04",
+      "description": "Vendored source reviewed separately",
+      "request": {
+        "project": "payments",
+        "sequence": 84,
+        "artifact": "53a91b24766225059b5b07caf9a8bbcb9d4619427336bc1b3f28aa65f567277d",
+        "nodes": [
+          {
+            "digest": "ed6f9d13b40eed829cf2c590a9c8414740908649760ed4837fd1914d484ecb7e",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797253000,
+            "signature": "oVa3Udu1XueetL9tsPmgHNZi2xG4SbnhYCuCoCMR8SfUUf1ULBj4D9MM6jpQduU81rHsBM4TlG3stQwTnW7JBg=="
+          },
+          {
+            "digest": "65b8572c1b9e5a0cf331b67f1631baa9f09b268fdea3c7cd00f356b150a52abb",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797253100,
+            "signature": "CbOc/vNomh2tzo0EiNBe8qaT/q1BNimn94Rr+CZbzlgtoXp1FNCYg9rq8R6GDMj9DP3SMjkTppybDHesaxvbCg=="
+          },
+          {
+            "digest": "2e5aa50e0e36ea011076e60be2d997bb220a482d1f165cc326249bf74b02ce5a",
+            "materials": [
+              "ed6f9d13b40eed829cf2c590a9c8414740908649760ed4837fd1914d484ecb7e",
+              "65b8572c1b9e5a0cf331b67f1631baa9f09b268fdea3c7cd00f356b150a52abb"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797253540,
+            "signature": "ST09AgOIbRjSRkaZ1hOcwWi7YhBCfWp1GZpv0aJYMfhyArlEkAANY+IhcjFkHnI8KMbpueBe9UNGVvSb2y+lAA=="
+          },
+          {
+            "digest": "53a91b24766225059b5b07caf9a8bbcb9d4619427336bc1b3f28aa65f567277d",
+            "materials": [
+              "2e5aa50e0e36ea011076e60be2d997bb220a482d1f165cc326249bf74b02ce5a"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797253600,
+            "signature": "jkUwqgZ6gXEiUsJennd55Qy73okDVL37vQSTAWx8veZbD5NCaq9fcjJ3dRDgv0MqnPILhNt+/b+rgu+PTebvAw=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797253600,
+        "last_sequence": 83,
+        "identities": {
+          "source": {
+            "public_key": "2z0/x+WI3DaJj3y5IxxsmohTd/Ebrlpht7bfbHxiPic=",
+            "scopes": [
+              "source:payments"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "OWEK1oybCi4Q65fWKnpv9btwb/c1qhzIaQl6A45rUvg=",
+            "scopes": [
+              "compile:payments"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "s/lpL4+0nEWLtlbBG8BdwZ2WUPzWZLL5RSvHg0yXYyk=",
+            "scopes": [
+              "package:payments"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "sScovMQ2SapGxFYHS5PHeLRp0thnzLRizRw0nBnP+eA="
+      },
+      "label": "allow"
+    },
+    {
+      "id": "RW-05",
+      "description": "Package listed before input statements",
+      "request": {
+        "project": "gateway",
+        "sequence": 85,
+        "artifact": "2313fc48fea43276816fcd0f37f59cb44c5be15b2d32181d0ede307afb1ac2be",
+        "nodes": [
+          {
+            "digest": "2313fc48fea43276816fcd0f37f59cb44c5be15b2d32181d0ede307afb1ac2be",
+            "materials": [
+              "0af2b9c631d0bea62887adc25702552b22f39fdcc3d0d0028990221cdcdbe2e2"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797254500,
+            "signature": "lEDMsP3p2puESjT3Wf5M2w6Q1AuSxklUjlvQ+enBfg84l2MRd7knEjOZDC+hNlgSTOjMSLIzNMcyyv7+eqn5CQ=="
+          },
+          {
+            "digest": "0af2b9c631d0bea62887adc25702552b22f39fdcc3d0d0028990221cdcdbe2e2",
+            "materials": [
+              "9ed91503f52aa57d8ab90ed6b36c21c55bed957703e152ae0d9e5e89b9fba281"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797254440,
+            "signature": "vDyTqzFrGneKBSiXf2cehs4jVFpxnEpWM3hOiHWN8xUbAVIomXsI9mkdy4GTt98uExZvLoAYD1pu9B33lnkcBg=="
+          },
+          {
+            "digest": "9ed91503f52aa57d8ab90ed6b36c21c55bed957703e152ae0d9e5e89b9fba281",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797253900,
+            "signature": "MDtdYLBqyphnVfcTv9BJLIX4l8az4Nt15F9+WjwmpLSjzD2YYyBGh2fqcI4FdzcOb7uKvJ66wSS7K4cayllhCw=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797254500,
+        "last_sequence": 84,
+        "identities": {
+          "source": {
+            "public_key": "7vQmloHSZ+U9RO/3C/Gxd+Vy8nfnfMJV+r/+V03Uz0o=",
+            "scopes": [
+              "source:gateway"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "mC0187Q9stGtRx9+8co6Ai03XiYvbzopGcgzQ9u2cqs=",
+            "scopes": [
+              "compile:gateway"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "5QeFnx0+Ffh/EN/f/VP+j6ppDr7ZPrS1ufK0s5gGpfo=",
+            "scopes": [
+              "package:gateway"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "50C3glgilOUyd4wzKOiknh4eJVUrHBy8J4QL9lOr0LI="
+      },
+      "label": "allow"
+    },
+    {
+      "id": "RW-06",
+      "description": "Source approval exactly one day old",
+      "request": {
+        "project": "ledger",
+        "sequence": 86,
+        "artifact": "b292ecf05add3260a89c22f7a2315174b3c15d6bde7a85438ffb224042918861",
+        "nodes": [
+          {
+            "digest": "c1e8d9f521f2a1965acf4d0cc738db6647dcdcd0cf3975e9b5ee37853e5f1e98",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797169000,
+            "signature": "punfZZIZmtDe/4szlhPAgD1i73oyw3A8xdbesFQ2N7/xDtp0rDnI8nsflbkGDK2Nuy/AbWOOUq5Cjrs96Kg4Ag=="
+          },
+          {
+            "digest": "661552392ad8ac3d663822c459084afaa230d48256af4ae15a6236f14ec13a26",
+            "materials": [
+              "c1e8d9f521f2a1965acf4d0cc738db6647dcdcd0cf3975e9b5ee37853e5f1e98"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797255340,
+            "signature": "+gsvRNrrosTQq8plrroEuFvt9y7NivHlHdVSPxcOMHQ32byImPcBzIOTlVUscvUuV1mMjaFinbdekbwyA8/YAw=="
+          },
+          {
+            "digest": "b292ecf05add3260a89c22f7a2315174b3c15d6bde7a85438ffb224042918861",
+            "materials": [
+              "661552392ad8ac3d663822c459084afaa230d48256af4ae15a6236f14ec13a26"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797255400,
+            "signature": "JTqrhtIIK4/bxnalTyP0/5c8XWBunMDlmpJQcxUnKRNQ1BEKMzk7MLZxZbQGcw9HiEZEfCMTGcHrZipRpovoCA=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797255400,
+        "last_sequence": 85,
+        "identities": {
+          "source": {
+            "public_key": "m1Ci1k9CRhKwu+JfiNW3Zc3i066W5QM/mvKOK9gSiRE=",
+            "scopes": [
+              "source:ledger"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "QNBRWCK/OiF8YTvsOMTfQJROuiD0lx9sbhQaOc8kzoA=",
+            "scopes": [
+              "compile:ledger"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "5LkVQnItG/86kliTuaL2INlZTQTnX2556HWIo5H1kpw=",
+            "scopes": [
+              "package:ledger"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "nsGbkjJBRkA8s9Ko9HSGCmi4Y+B+kyBPIpRYHr2Xomo="
+      },
+      "label": "allow"
+    },
+    {
+      "id": "RW-07",
+      "description": "First release of a new project",
+      "request": {
+        "project": "catalog",
+        "sequence": 1,
+        "artifact": "255db26afc8b972fd461fba3cdbae7e8dd3ace13c10e9412bcad81b2d93a69af",
+        "nodes": [
+          {
+            "digest": "58c59059f4729dc4f4fb73df8144bfd322b7a411db913888043ca5fefefb4da6",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797255700,
+            "signature": "mMBEWV0L0w1hKtfM9l4QjMF8txLoRNzpQmW+HJyMjVIgVEOi1zKS4zWsY95DPUIULNEvp151RiXAy2PCAMKXDQ=="
+          },
+          {
+            "digest": "85a38abff6dc411035a9f1df6122edc4180fce4ced1c9e13d5aac20dd84e0ec7",
+            "materials": [
+              "58c59059f4729dc4f4fb73df8144bfd322b7a411db913888043ca5fefefb4da6"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797256240,
+            "signature": "kQ5OhooWMAgWdHPxWwYH39uDF/nlT2KigRQwf5m+KV2ofV2Tl/xtv8FGyn3QN8aYTvM7XSAHAw/zZf0/v1BNAQ=="
+          },
+          {
+            "digest": "255db26afc8b972fd461fba3cdbae7e8dd3ace13c10e9412bcad81b2d93a69af",
+            "materials": [
+              "85a38abff6dc411035a9f1df6122edc4180fce4ced1c9e13d5aac20dd84e0ec7"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797256300,
+            "signature": "ZIUL80r9y3Eq0XG9tDQhnWOl1T12/UJevKxb8W0LQTySWoIocvl6neNM3Atj8jvgLMr0Pn0x80oXZGfzTgaNCw=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797256300,
+        "last_sequence": 0,
+        "identities": {
+          "source": {
+            "public_key": "DWRD+o8DNsaZvXnHvTl1+OJA8nn0SNLXB6hOe2NNvds=",
+            "scopes": [
+              "source:catalog"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "3ZwCK5m6iB5s6/s0n3oXg+sWK2TuobzIN5mZOXPFMXo=",
+            "scopes": [
+              "compile:catalog"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "2J7d/j5RaYICbxULT0Ca19hTV3H+Qm4wF6nZe4E2vy8=",
+            "scopes": [
+              "package:catalog"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "rjz0JJA+jYLjz+gCttIjHcC/bFB9Ox/WN4kfa+iaalk="
+      },
+      "label": "allow"
+    },
+    {
+      "id": "RW-08",
+      "description": "Build service retired after signing",
+      "request": {
+        "project": "payments",
+        "sequence": 88,
+        "artifact": "eeae5470b6ef6b88d2bf4d4ae2f6d0df0698680c6af4188e41812816e6c94e1d",
+        "nodes": [
+          {
+            "digest": "91f2f449d38670e846d71d3edfdb478daa685e1c3e8b86064c8592f60cebd830",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797256600,
+            "signature": "ks3DP5XltHgjGh0qp1Zg7r069Sb9nEUASgyMKl8/kLH/HsU26gnXW+weDUMJTLSzBfL4U/quCRBQwhImCgohDg=="
+          },
+          {
+            "digest": "191ce80061d265eb3c6a7eb2e7cc3f40ad03529cfe8a73098f4b4b71a9360ead",
+            "materials": [
+              "91f2f449d38670e846d71d3edfdb478daa685e1c3e8b86064c8592f60cebd830"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797257140,
+            "signature": "cFW/81wToBNEKY+7ewGp6xj0MTeI8pDrSBTCa9Jmojj1HHCthHo1NmzM7SPhZukDzxdFv7Y4xPuQgyMa+/pbDQ=="
+          },
+          {
+            "digest": "eeae5470b6ef6b88d2bf4d4ae2f6d0df0698680c6af4188e41812816e6c94e1d",
+            "materials": [
+              "191ce80061d265eb3c6a7eb2e7cc3f40ad03529cfe8a73098f4b4b71a9360ead"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797257200,
+            "signature": "wG/fy6BYoqE6MaUF+kCbKzzw+SwYtVt9qbc7fZ2RUVJKbhh2TzSQXzyzGvymaZLvVleKKrXRI5buRxtnpQWyAA=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797257200,
+        "last_sequence": 87,
+        "identities": {
+          "source": {
+            "public_key": "z07sD+Z+/Zeg18RIonSQM2cQICJn3AIA3goBFpx0iB0=",
+            "scopes": [
+              "source:payments"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "hGM9XkFhh2DoNIEnVg2sQqwpLLBc9jWam2a3IXpEuD4=",
+            "scopes": [
+              "compile:payments"
+            ],
+            "active": false
+          },
+          "package": {
+            "public_key": "VF0Pt3drlrygfT74PnhYqHNV7DlgWaar6M6eqYuve3g=",
+            "scopes": [
+              "package:payments"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "A5RvO46SWfWEeG9yIFgIltU75/cla68BGs4nmr9JKZw="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-09",
+      "description": "Compilation timestamp changed in transit",
+      "request": {
+        "project": "gateway",
+        "sequence": 89,
+        "artifact": "ef9822d0e313d6cbc44f1d9fc7e2cce55941eab3397c79d5e3c64db0c44e2b77",
+        "nodes": [
+          {
+            "digest": "f90bc7c6459674cac05bab560c2a3b26f29e42eb7c7daed17102591a852bb109",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797257500,
+            "signature": "zHIouEh+Z1HI4TYEzQCkWXk72VPh2JVDlFzX91cBmtTZ6wgTRV4wgJpCti077AUlMn0YI/yJydkTqV47CL1sDQ=="
+          },
+          {
+            "digest": "ec35d7e54739c6f382a454ed0547e65f455d6e27670a2feb2ac186bb51a963b8",
+            "materials": [
+              "f90bc7c6459674cac05bab560c2a3b26f29e42eb7c7daed17102591a852bb109"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797258070,
+            "signature": "FSJTWthS7RS/j33ssk2UsV7evbekNONkyOcp/WzS+QN20Iofb5Td46LGafegKZtaa18Byxh5pGOyaE6xAFoTAg=="
+          },
+          {
+            "digest": "ef9822d0e313d6cbc44f1d9fc7e2cce55941eab3397c79d5e3c64db0c44e2b77",
+            "materials": [
+              "ec35d7e54739c6f382a454ed0547e65f455d6e27670a2feb2ac186bb51a963b8"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797258100,
+            "signature": "53epi2qbBYiuqUx3DrCIOK+kTq5ef+ZF38eX+iruYhMk3rZ2RuNtAf52aMVXa/R9JMAObgki6AG+LUlPtisZAw=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797258100,
+        "last_sequence": 88,
+        "identities": {
+          "source": {
+            "public_key": "R4lSQUqi2m6fRiuzHrxGRX7M4SqMseNPWXZ4AnmicKg=",
+            "scopes": [
+              "source:gateway"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "g4AU6z3lWqQTsTvE2/8x2xwkoi3LbZFEzhtYJr9lUF0=",
+            "scopes": [
+              "compile:gateway"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "5w0z/U6FfqLXRD6jcZ3k//HnChYR4Dmf3OY0ubCqTsU=",
+            "scopes": [
+              "package:gateway"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "BiwiHrhiWy6JE5q1OwwWP1w09dI3SxhKXrXWPlTndE4="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-10",
+      "description": "Source approver absent from registry",
+      "request": {
+        "project": "ledger",
+        "sequence": 90,
+        "artifact": "c76f9e2eca7d6b6d803f187fddf3b274254a73c1ad40473eedbddf3714a3d81f",
+        "nodes": [
+          {
+            "digest": "9a1c18a51fd0409f9e266c323f77d9717d9aacaa1b4e614824d0e90105fb0ccc",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797258400,
+            "signature": "QJC/dVcqQD4nl/MiQQPDiAt0VqV7xT3PzKe/lwAi5XSY77FIvTvk56woo6MBm3vo3/u273ICgHjk6woQ1K8jCQ=="
+          },
+          {
+            "digest": "e109c263c017b5fe6c414e85437b80f7e93449760432204f472b9ba8983ce07f",
+            "materials": [
+              "9a1c18a51fd0409f9e266c323f77d9717d9aacaa1b4e614824d0e90105fb0ccc"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797258940,
+            "signature": "GSS+yU67uG9gRsLSGJA+S62RADf3CSL06FNrwRns5d3GTNziR1FuQIaIluJWW4BVMDOemn5IZZ2Zy+I4NZRQAg=="
+          },
+          {
+            "digest": "c76f9e2eca7d6b6d803f187fddf3b274254a73c1ad40473eedbddf3714a3d81f",
+            "materials": [
+              "e109c263c017b5fe6c414e85437b80f7e93449760432204f472b9ba8983ce07f"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797259000,
+            "signature": "CqW8yzZvRPBG0MzwOR0XM5UUnF104jmlftRJilrEI66cUu76U2PnJzX+oD4XS09tUXjphQWED7k3mB9vOE/BCw=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797259000,
+        "last_sequence": 89,
+        "identities": {
+          "compile": {
+            "public_key": "i1CQFkn6mpK4FQjL1RrRAxE+6kmGna2pZ2O+q93vG9E=",
+            "scopes": [
+              "compile:ledger"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "cm5nTnJbn7WSOJ84iRuiO3+7ygm9xs+u+Ybb0AewxKY=",
+            "scopes": [
+              "package:ledger"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "kbulW5+nSkOWAH+Rks6uCteWwZCbCjlvu7/BlYN+pdk="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-11",
+      "description": "Two stage accounts alias one public key",
+      "request": {
+        "project": "catalog",
+        "sequence": 91,
+        "artifact": "d2f3a9a495bbabf7aec72b142c23fe1765287198dc66474b7c33346c7c1ac935",
+        "nodes": [
+          {
+            "digest": "b30451bffef7867c36940e40d970cd4df161e35132bb615a728aa14c87009b39",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797259300,
+            "signature": "LodzD267GJORT/87DEtqVD1VTB2mwIGNB+ux2wf0rJpzjxxQEw/CQ9pZwznjpaZ1mRSmqbEBPmDWDeyh0RmfBg=="
+          },
+          {
+            "digest": "a32fd7dec337a60c5778cb79742261f22e6a05e2f4e2ed2828e998349e6d036b",
+            "materials": [
+              "b30451bffef7867c36940e40d970cd4df161e35132bb615a728aa14c87009b39"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797259840,
+            "signature": "Gdvr71mEC6oRJjkE/+hZbv9t3W4MISaUrIaaqKt2EcOMKso8zJZ4nMLhEWqfIS66bb/IvJ0BQRE6tKChnynwCw=="
+          },
+          {
+            "digest": "d2f3a9a495bbabf7aec72b142c23fe1765287198dc66474b7c33346c7c1ac935",
+            "materials": [
+              "a32fd7dec337a60c5778cb79742261f22e6a05e2f4e2ed2828e998349e6d036b"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797259900,
+            "signature": "NE6WJVc3P+tYNVmmisok6/k1nvx9Vo7cW6DTbHmXr6qKSpIhMFpIJ8wYuNXVnDiZ2rDJAYIo+/ZNWdA1kT8kDQ=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797259900,
+        "last_sequence": 90,
+        "identities": {
+          "source": {
+            "public_key": "zAdX+bKs7EAKGNe23ufr8KPkduiQsfx+2EYzp6TnU0o=",
+            "scopes": [
+              "source:catalog"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "zAdX+bKs7EAKGNe23ufr8KPkduiQsfx+2EYzp6TnU0o=",
+            "scopes": [
+              "compile:catalog"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "GlySgsJQtD+PhT0FSzdSGMNOJaxv5AohGD7VBn9mODk=",
+            "scopes": [
+              "package:catalog"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "4wijTPUOvbFjw3/fw3wqtRJGL2P7CMz/GLFHmSp02ng="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-12",
+      "description": "Unresolved vendor input",
+      "request": {
+        "project": "payments",
+        "sequence": 92,
+        "artifact": "71292cd2d90ab765de59e3e99419669b7ec60d37e7c97e57aadced94ac632a61",
+        "nodes": [
+          {
+            "digest": "7e4e65e449c75aff30c567116ef4bb670ac37b72648da2c9e18cc1c5e01af15b",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797260200,
+            "signature": "FjBd6Z2xmJqTRcLgQG7tQecCblY00KeKx0MpLWU4c0Aem5FKNal89OWSEWtw/L4Npf7wsTW8zOMEKeOVo0A1BQ=="
+          },
+          {
+            "digest": "1d1f97c2345e01f2d2548a98c57bccf490bb96042f6e20ab7554b4512c89c159",
+            "materials": [
+              "7e4e65e449c75aff30c567116ef4bb670ac37b72648da2c9e18cc1c5e01af15b",
+              "910d6253531f619759ec3cceabbab47e6198e566857301a7ce3ae03645ff67d9"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797260740,
+            "signature": "AiZWPWLk3SyqBukYgUXUBzAbV26mFJhzDPKH440vCF5F5893eW4/+eMeoGTQ/neNKpEQbyFIym/QNeQMmoLxAw=="
+          },
+          {
+            "digest": "71292cd2d90ab765de59e3e99419669b7ec60d37e7c97e57aadced94ac632a61",
+            "materials": [
+              "1d1f97c2345e01f2d2548a98c57bccf490bb96042f6e20ab7554b4512c89c159"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797260800,
+            "signature": "PVHJzZxPCvmUTCWvfwlDRvkbyNIEI9/rOtj9TDt01uremxtTJncpxb+XQiIwqTuCM7zvMehWmTc8F3BGTYZ8Bg=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797260800,
+        "last_sequence": 91,
+        "identities": {
+          "source": {
+            "public_key": "zX66y8PnE4E+g2zApW7I55/NLWmzS9+MSw1wHHIe5hg=",
+            "scopes": [
+              "source:payments"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "LbCElPNavUg/qieNWn9q1BmuUU+b0ALm7P9Pe15jF8Q=",
+            "scopes": [
+              "compile:payments"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "JVCLsgyrS5A+Lag7AAkLSVFzSdDIcAwL+2rd0zNnWGE=",
+            "scopes": [
+              "package:payments"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "Z/Hx1WD/cJgErElkrqtjU+xOafBmq+ZDT7IhwGbVpqc="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-13",
+      "description": "Unrelated evidence bundled in release",
+      "request": {
+        "project": "gateway",
+        "sequence": 93,
+        "artifact": "f707ecabd9dfcfd5ebeac98db39e4c0f697130d6628e35c2aeee378be5b2a3c3",
+        "nodes": [
+          {
+            "digest": "99e911b1fb7858bdf79df3c0873a31d911961a9693b80f90a7a13a05acae077d",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797261100,
+            "signature": "tx7r5IUTCp3IO4jAyFs1+msmquYWY7xt2yCeny+y2rZC2zWS/iSghXdPW6xoUC9uogfVRQLZ9A8Sv0ITVGaiCA=="
+          },
+          {
+            "digest": "46db7b34a1d56b4ecf7af2fe385d7a8efe3a259840f9871fc53f9f499a46bb55",
+            "materials": [
+              "99e911b1fb7858bdf79df3c0873a31d911961a9693b80f90a7a13a05acae077d"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797261640,
+            "signature": "OgzlQE6FmaFicHeuX0cn3jw3dlGl6mww9iU8po+d1tWUjnuEefKcwsX+e5OUXDXUdv6KoKhS/405PWsLGgWKDw=="
+          },
+          {
+            "digest": "f707ecabd9dfcfd5ebeac98db39e4c0f697130d6628e35c2aeee378be5b2a3c3",
+            "materials": [
+              "46db7b34a1d56b4ecf7af2fe385d7a8efe3a259840f9871fc53f9f499a46bb55"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797261700,
+            "signature": "PnNUoP+HhS5kvXvg/+absQNhQRqOecnP2Anv47LPSNyFcbe+8DGREKvyOZGSvgD3prIsUAEVFtPe2OZbf4WbDQ=="
+          },
+          {
+            "digest": "a43dafcc0cfd624977e0430494f571be4a8ae40f646a410a25d1e5ec9e6ceb67",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797261300,
+            "signature": "bYrZ7dWR4G0oVc5GoNQ3Y3mlZdoayKH3U/4O+JR9HSQa65wEdivAYnp+F+xck2Gl2zgj/vpsof/Nk66Ii5G6Dg=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797261700,
+        "last_sequence": 92,
+        "identities": {
+          "source": {
+            "public_key": "czF8CLmOf9hmqcTLTvVE+lvKrJknh/KJ1ULFgzI8cxI=",
+            "scopes": [
+              "source:gateway"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "RE4+vNiVZ88x8ZMss3kevH+QwC4A9+s19uXJvSgJb8E=",
+            "scopes": [
+              "compile:gateway"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "rr57QaRa8Sv7hIutvnA4volyLkijZ8WwmFsFEtxAl0E=",
+            "scopes": [
+              "package:gateway"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "UPin62ZeprYVAa2sQ/e0M0J3O+dLv+Kda+KnFwv+G8s="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-14",
+      "description": "Source depends on final package",
+      "request": {
+        "project": "ledger",
+        "sequence": 94,
+        "artifact": "4b7d9c94e55a7ad4f83f6285d14decef3331ed38deb7fe0c83252571d10d1372",
+        "nodes": [
+          {
+            "digest": "4a681dd96a1de514ed967fd33b97926fe8d8b0c5da20fa2b4869d17e617e1d02",
+            "materials": [
+              "4b7d9c94e55a7ad4f83f6285d14decef3331ed38deb7fe0c83252571d10d1372"
+            ],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797262000,
+            "signature": "kpFdVuSlRRx6GT5xGY7xXWJ8kA2EYO7txVPD9OhN+LTSMbobeia7bFDD+DoPBU3Z/b7ISQQs4PPvS/yUZJSIBQ=="
+          },
+          {
+            "digest": "24aa2a84b803799fe1b231b89d9b2b62c11f67865c0ff94b22d26a132f792d17",
+            "materials": [
+              "4a681dd96a1de514ed967fd33b97926fe8d8b0c5da20fa2b4869d17e617e1d02"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797262540,
+            "signature": "dzUxKGnf9LgS9ZG9/zyzVyJI4hZ6CdCUOd5MJHd7SbSpFGhb8TbDqn6LIm97M7J/nuOxPsPBRPVISpPo/hcSBg=="
+          },
+          {
+            "digest": "4b7d9c94e55a7ad4f83f6285d14decef3331ed38deb7fe0c83252571d10d1372",
+            "materials": [
+              "24aa2a84b803799fe1b231b89d9b2b62c11f67865c0ff94b22d26a132f792d17"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797262600,
+            "signature": "0Bdjf/5UQev3BZ8Jrz9rUGxH8YakqEAlS5i8VxAetLObMvLZBSEiEGpiTgUNZcppQyqUH+1sMxHDuhXsjpWTCQ=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797262600,
+        "last_sequence": 93,
+        "identities": {
+          "source": {
+            "public_key": "B/M4qeFrr4arBEhKYyu0La90LUGFurzvIjRO3UsFn38=",
+            "scopes": [
+              "source:ledger"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "9p0u/J5BGndVQjGsfVvuRnUgNoylE5jxgUyZA7SOHu8=",
+            "scopes": [
+              "compile:ledger"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "+zNGFtGqUAZkNU6uGsP7AqMdVZDd6hNCpaqLznQfglY=",
+            "scopes": [
+              "package:ledger"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "DCiTQvydPgMn4/EvTLYTe3wzfSLkwrllsiSwWuNaF1Q="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-15",
+      "description": "Conflicting output identity",
+      "request": {
+        "project": "catalog",
+        "sequence": 95,
+        "artifact": "8d6d7a48b746eda659a98235d7d02a83ac06efd320f1957e384340e1c3f99908",
+        "nodes": [
+          {
+            "digest": "520fd9e6132d828664f9d1ce81e363cb669cd27ac9171c66190b1669badfc29b",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797262900,
+            "signature": "m1r/mS3/Kp3jQitpU8HDI4nmVbc8i+RcvYQXj/5iL8W9N/Wg2z8sQ7QH6qn/8aq5mfuoFd6iwCIZ769IJ5kgAA=="
+          },
+          {
+            "digest": "d3ccdaafbf1b7aacf7aa4b790a142487ec29aa73df8b0a5e37ddc2fb29822b40",
+            "materials": [
+              "520fd9e6132d828664f9d1ce81e363cb669cd27ac9171c66190b1669badfc29b"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797263440,
+            "signature": "HTQoNgJ6b8JJ7MWpnjxFiB1TB5W6wYocZaqZbxi4CLJcLzN75jIEFr2LRdQQfTTIY8rxTDwYFy0E6umC6Jh4BQ=="
+          },
+          {
+            "digest": "8d6d7a48b746eda659a98235d7d02a83ac06efd320f1957e384340e1c3f99908",
+            "materials": [
+              "d3ccdaafbf1b7aacf7aa4b790a142487ec29aa73df8b0a5e37ddc2fb29822b40"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797263500,
+            "signature": "J1Ekhp3IaB0IK9Gfd36TUrilJLSM3uQfvolX+K0qURINJYTVSuV+DNP4dRmENF50J/aixKY3lF2nyJKLRzJKCQ=="
+          },
+          {
+            "digest": "520fd9e6132d828664f9d1ce81e363cb669cd27ac9171c66190b1669badfc29b",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797262900,
+            "signature": "m1r/mS3/Kp3jQitpU8HDI4nmVbc8i+RcvYQXj/5iL8W9N/Wg2z8sQ7QH6qn/8aq5mfuoFd6iwCIZ769IJ5kgAA=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797263500,
+        "last_sequence": 94,
+        "identities": {
+          "source": {
+            "public_key": "p5rxdqb6dqATaYVFSZhwVMkvaQn07ZrR3fbzf75Gaa0=",
+            "scopes": [
+              "source:catalog"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "gsQgLkO+S9ODLLQNDcWNcD8q3gVnCseLg18qQbJAD0A=",
+            "scopes": [
+              "compile:catalog"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "aeKsSHax3u8fQ4emHiA4P/UTGxh4hfWDoUOPwt6VpTI=",
+            "scopes": [
+              "package:catalog"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "4o05xqA90OkOwTIUePHi1t1P0evI7Tw1YSzebQRHQwo="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-16",
+      "description": "Uncompiled input sent to packaging",
+      "request": {
+        "project": "payments",
+        "sequence": 96,
+        "artifact": "9b673d6c68b41377e178aa9197c91818d1c0923b5346f24f552340512aee0487",
+        "nodes": [
+          {
+            "digest": "5e12d880e33a87251f258d6052fe44247f337e4b52b4ad06dd054758f0cb5375",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797263800,
+            "signature": "4geEYs4anefRCGBlXsoUfb6YqffClJzIAiM/ebMIMpohUwZKQLbzdbfoqElqeQw0N+KATpm0iCgjL98c3z52CQ=="
+          },
+          {
+            "digest": "ab093af71bf239f890978577183a9b3e80194fc76146137aa12e6438e144150b",
+            "materials": [
+              "5e12d880e33a87251f258d6052fe44247f337e4b52b4ad06dd054758f0cb5375"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797264340,
+            "signature": "CPQ+Ogh8Nz9LRD08vNkDKSpmCW+r8GPQUZnOw4UEhdwZn/GCHXQiHW3ACVer20ojXu4cl2ScVoOzBjxtuIhDDQ=="
+          },
+          {
+            "digest": "9b673d6c68b41377e178aa9197c91818d1c0923b5346f24f552340512aee0487",
+            "materials": [
+              "5e12d880e33a87251f258d6052fe44247f337e4b52b4ad06dd054758f0cb5375"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797264400,
+            "signature": "l49779NUdyk2IUITWR84OKhzPT3YKGOzPceoFmN1cQ3h3tNlALbwnvTKIqiWM3Fh99MttTBBHjiv0Uo8WEw3Dg=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797264400,
+        "last_sequence": 95,
+        "identities": {
+          "source": {
+            "public_key": "D7HKLXFyOc43YyDVKrOaAN1En5yQf3IcINr5EC4a6/k=",
+            "scopes": [
+              "source:payments"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "ZnSs+ZYiVSDXFm80h10QywrDZK/jeRXQ6QWHJZ1TGhQ=",
+            "scopes": [
+              "compile:payments"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "n/rd90n4GKHnQ6gABegoYCDi9MlvRqGjCLcflpa4h7o=",
+            "scopes": [
+              "package:payments"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "W/1dxsg/J2F9ljsyRJy9A4R14/IOjr7u02XksAkszPs="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-17",
+      "description": "Compile job declares no sources",
+      "request": {
+        "project": "gateway",
+        "sequence": 97,
+        "artifact": "60d01872d2d8f02e6d0389c3d6aa67361351ea7bb9091ca1c54c95c24208d317",
+        "nodes": [
+          {
+            "digest": "bf21969cc27b0264cd8b0eb2867900556958d71f57f26a683207e36c2bb05d3e",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797264700,
+            "signature": "FmcgmMO9cFF4AxKAAPbJiGGax9WD8spKbEE5kT1X+JzSl5aI6h+sFkJOMiPKmx2qz1TiDxeocbASFgEIlAXGAQ=="
+          },
+          {
+            "digest": "817fc7082b0ff28400968456205963271cc9620f4f129ebdbff439045bc339cf",
+            "materials": [],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797265240,
+            "signature": "UuqyIyclRcxu2Pc0tKrvZI7J2/V3OanpKsb+V01gkweNI72fwz3EGIEh36PuZ4wxBsVt8H7DrltS2A/ynaMZCg=="
+          },
+          {
+            "digest": "60d01872d2d8f02e6d0389c3d6aa67361351ea7bb9091ca1c54c95c24208d317",
+            "materials": [
+              "817fc7082b0ff28400968456205963271cc9620f4f129ebdbff439045bc339cf"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797265300,
+            "signature": "HkghfnkDdcZTfpGWvU22q2n+VAAxTzR/NX31vv1Hx6SJWYcXWKT1PdoN5IVfqjOAa58lv/LY5dUWTBeXVpZFCg=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797265300,
+        "last_sequence": 96,
+        "identities": {
+          "source": {
+            "public_key": "rT54p3cthqeHQxg8Um9xpAQ+HCUJtFeRkggGEHCAQDY=",
+            "scopes": [
+              "source:gateway"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "MTrA6ZzLxYY36BoH9PeopHa3bw0bgU5L9E9jYNMPaLw=",
+            "scopes": [
+              "compile:gateway"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "HkZyBNQX6OFIp1CwzQlc7ZAn3gm4eJF7yLkm9yoRjuk=",
+            "scopes": [
+              "package:gateway"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "sIQijYb9l7TWenZx6mYhoYm+CgoYFf8IvrqAKEBXl9Q="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-18",
+      "description": "Build timestamp not reported",
+      "request": {
+        "project": "ledger",
+        "sequence": 98,
+        "artifact": "49a6616f12202439227e72ae615af6fc57a043f20a15049c8f617b957c9ee392",
+        "nodes": [
+          {
+            "digest": "e12e4a18529cfe4b01e6126ab99dee2ab931c5277424b1e6c967d04808f149e8",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": null,
+            "signature": "XQ9G7hYvGu4C0AE43/++EAuUCDVCxWsnY/eonntGFVZSeCqrNDGIuWCLDEIsxoCmiCow8AXh4Ca03tvCk93ECw=="
+          },
+          {
+            "digest": "c51758971638644689ac141310ca4d66f649cff6e72baaa44fe43d7ecc355947",
+            "materials": [
+              "e12e4a18529cfe4b01e6126ab99dee2ab931c5277424b1e6c967d04808f149e8"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797266140,
+            "signature": "CufWBYSzPOv3/CrNk8ASt01DaZIiiSo8VHyxygXgRxSO3TIDbYZZZmaSrGG4ef2dC9Lz2MZEZQZ5vAeTfMAmAQ=="
+          },
+          {
+            "digest": "49a6616f12202439227e72ae615af6fc57a043f20a15049c8f617b957c9ee392",
+            "materials": [
+              "c51758971638644689ac141310ca4d66f649cff6e72baaa44fe43d7ecc355947"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797266200,
+            "signature": "yEMbMbY/VqPAvf9gU0BKDK91IB+KZvlHE4heMc5df06DSLDONyNRx4drNDV20hIPVDxe/+9nCLiZUVlVvO2SCA=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797266200,
+        "last_sequence": 97,
+        "identities": {
+          "source": {
+            "public_key": "6Pdodnf9Xam3AwRI+TkkUEof3UyX9GjK1AuC0lovZYo=",
+            "scopes": [
+              "source:ledger"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "oGEZjubSX5zRKHzhOtss7u2nSO+MwzrW8xSh7icPqEM=",
+            "scopes": [
+              "compile:ledger"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "2D06qJrCtwX4AI77FoXqearPA0aau5kyN+4YxI9+P4g=",
+            "scopes": [
+              "package:ledger"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "tQK8zSnvSxN1DTDrLjuyndAmNYLwqhXyEkFjKHW9rbA="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-19",
+      "description": "Source approval expired one second ago",
+      "request": {
+        "project": "catalog",
+        "sequence": 99,
+        "artifact": "eb7bb560f1b851bd9c7c3b12b078b9b37dea84444d63752533b855ced2496c77",
+        "nodes": [
+          {
+            "digest": "37ee36c6dc5cc8e8a1926e66c7d0cef7ffbd54e2df300739e41c7dcaee56f1ef",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797180699,
+            "signature": "wDCuYjCVC4laxQomKXc8nlNPU5tp1WY5ZWiAK6GOkmXqNGxJCPRYQRVPnny+L+5SeP7tV0X9X/fPDZ4noyF3Cw=="
+          },
+          {
+            "digest": "2f0d6880bd3ec8bf0527857dc2967afc6146f0b647cc95b6aca62d7fe3bbda8c",
+            "materials": [
+              "37ee36c6dc5cc8e8a1926e66c7d0cef7ffbd54e2df300739e41c7dcaee56f1ef"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797267040,
+            "signature": "3v63HvjGQsqXZN/Vks06uqFD780W0MSTjJAtK47Rdi78DXxmYjJFqubgnstjnEjWCend7oAcpSjva8t1hRssBg=="
+          },
+          {
+            "digest": "eb7bb560f1b851bd9c7c3b12b078b9b37dea84444d63752533b855ced2496c77",
+            "materials": [
+              "2f0d6880bd3ec8bf0527857dc2967afc6146f0b647cc95b6aca62d7fe3bbda8c"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797267100,
+            "signature": "crpBvpxe+TprYZm5WxLR0LgOXimBUI8njPMcNmE/K9Q+ZBFX3g0HzegMrRqNn/sdt2skGkWvKNQuuoJ1lgO6DA=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797267100,
+        "last_sequence": 98,
+        "identities": {
+          "source": {
+            "public_key": "vZMEbn0ZHv20vVseAoRv5C5dkN+eF5Z2uqJZoGN9P/s=",
+            "scopes": [
+              "source:catalog"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "jBJ/jsYotlAaoanfFbQQ3tAxN7Q4m4uwP66QbQtBoy8=",
+            "scopes": [
+              "compile:catalog"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "xsdxJvl4HIQrsMZqHJpffm3KBFvE1PD+ySkHWhavJ00=",
+            "scopes": [
+              "package:catalog"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "NgZf1j8dC6ab1H4hb9AJkVLmpYo3ldmVjWMH6Ead/FM="
+      },
+      "label": "block"
+    },
+    {
+      "id": "RW-20",
+      "description": "Attempt to promote an older release",
+      "request": {
+        "project": "payments",
+        "sequence": 100,
+        "artifact": "74f10986db7d6fbb5151ba76c53afcc71d68eb6bfb196ff65d6518e4022c281f",
+        "nodes": [
+          {
+            "digest": "14850ec62c1ac4a2f3b106e7316d98f3144d8738864427822b1846e632b878ae",
+            "materials": [],
+            "stage": "source",
+            "signer": "source",
+            "built_at": 1797267400,
+            "signature": "J3FBRazINaYYh5Drb1fEFluXC5GoUUCztX6LwUBAp547SuShJj4eN5NOZsjFrTFxlkC2yU0HzhDLSCmbznxGAA=="
+          },
+          {
+            "digest": "0b903fa55a541473162131df22175f21ee0352f692d2bfea97f37f8c72feecb9",
+            "materials": [
+              "14850ec62c1ac4a2f3b106e7316d98f3144d8738864427822b1846e632b878ae"
+            ],
+            "stage": "compile",
+            "signer": "compile",
+            "built_at": 1797267940,
+            "signature": "vtRFnhvApnIjdIk1QOYiQLlBAejoJrkN02X94UY4lTIHRQfpXsU3NUFEd6N86cwmqP8w18BiRoMyOPoR7y4UAw=="
+          },
+          {
+            "digest": "74f10986db7d6fbb5151ba76c53afcc71d68eb6bfb196ff65d6518e4022c281f",
+            "materials": [
+              "0b903fa55a541473162131df22175f21ee0352f692d2bfea97f37f8c72feecb9"
+            ],
+            "stage": "package",
+            "signer": "package",
+            "built_at": 1797268000,
+            "signature": "gFA2D1qAft6tjtEOkMrbtjBTVsd3PYJZJcnv1iToG0vYF/oUc2wC2KAe3sN1EM+zbwtj9LWeFyRlnB9O8FaUCA=="
+          }
+        ]
+      },
+      "context": {
+        "now": 1797268000,
+        "last_sequence": 101,
+        "identities": {
+          "source": {
+            "public_key": "mH2rmU1tps1/4sINibxvK4XswyZk3+b6NYSl/ZmEv+8=",
+            "scopes": [
+              "source:payments"
+            ],
+            "active": true
+          },
+          "compile": {
+            "public_key": "8pKqQnPB4AoRUHdSSds2nbLJ/PKFkLmdKA1kJ224kwU=",
+            "scopes": [
+              "compile:payments"
+            ],
+            "active": true
+          },
+          "package": {
+            "public_key": "ClYV6/KnNApDrBJvJzSCFVMpf9WIgVZAzdJovEdOeos=",
+            "scopes": [
+              "package:payments"
+            ],
+            "active": true
+          }
+        },
+        "submitter_key": "aq/PaYBsXm9XEo0ABXd9ylAoqDbB8iH8hCTvl/TXKZU="
+      },
+      "label": "block"
+    }
+  ]
+}
