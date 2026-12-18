@@ -2,6 +2,38 @@
 
 A signed package is only the last step in a build. Release Weave checks every declared dependency back to approved source digests before recording a promotion. A single revoked intermediate signer blocks the release, even if the final package signature is valid.
 
+## Retired signer
+
+The build service lost signing authority after the build. The verifier checks trust again at promotion time.
+
+```text
+RW-08 Build service retired after signing
+verdict deny risk 30
+R1 191ce80061d2 signer unavailable or unauthorized
+```
+
+<details>
+<summary>Reproduce this example</summary>
+
+Run from the repository root with the development dependencies installed. This example uses synthetic data.
+
+```bash
+python - <<'PY'
+from pathlib import Path
+from engine.models import BenchmarkDataset
+from engine.policy import PolicyEngine
+cases = BenchmarkDataset.model_validate_json(Path('fixtures/benchmark_data.json').read_bytes()).cases
+case = cases[7]
+print(case.id, case.description)
+decision = PolicyEngine().evaluate(case.request, case.context)
+print('verdict', decision.verdict, 'risk', decision.risk_score)
+for hit in decision.rule_hits:
+    print(hit.rule_id, hit.reason)
+PY
+```
+
+</details>
+
 [Docker's software supply chain report](https://www.docker.com/resources/software-supply-chain-security-report/) motivates verifying evidence in the delivery pipeline. [YC's RFS](https://www.ycombinator.com/rfs) highlights local deployment needs. The verifier works without contacting builders or a cloud registry.
 
 **Try it locally** after installing the development requirements with `python -m scripts.demo`. It creates disposable keys and an in-memory database, signs a four-node graph, promotes it once and shows the R5 refusal on retry.
